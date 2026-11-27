@@ -6,6 +6,7 @@ All dimensions are inches. Edit the tables below and re-run:
 import os, subprocess
 
 S = 6.0                       # px per inch
+GAP_MIN = 9                   # min px for undercut / top gaps (drawn exaggerated so they read)
 PAD_L, PAD_R, PAD_T = 120, 230, 80
 FONT = "DejaVu Sans, Arial, sans-serif"
 
@@ -23,11 +24,13 @@ MAT = {
 #   cutout - 2 x bead.  HM lite w x h = visible glass.
 WOOD = [
     ("WD-F",   "Flush",                     84, []),
-    ("WD-NL",  "Narrow Lite",               84, [dict(kind="lite", w=6.125, h=21.125, top=12, lock=7)]),
-    ("WD-V",   "Vision Lite",               84, [dict(kind="lite", w=11.125, h=11.125, top=16)]),
-    ("WD-HG",  "Half Glass",                84, [dict(kind="lite", w=24, h=30, top=10, stiles=True)]),
-    ("WD-FG",  "FG / SCLC (Full Glass)",    84, [dict(kind="lite", w=24, h=66, top=7, stiles=True)]),
-    ("WD-FG+", "FG / SCLC + (Full Glass)",  96, [dict(kind="lite", w=24, h=78, top=7, stiles=True)]),
+    ("WD-70NL",  "Narrow Lite",               84, [dict(kind="lite", w=6.125, h=21.125, top=12, lock=7)]),
+    ("WD-70V",   "Vision Lite",               84, [dict(kind="lite", w=11.125, h=11.125, top=16)]),
+    ("WD-70HG",  "Half Glass",                84, [dict(kind="lite", w=24, h=30, top=10, stiles=True)]),
+    ("WD-70HG-ADA", "Half Glass ADA",          84, [dict(kind="lite", w=23.125, h=31.125, top=10.125, stiles=True)],
+        ["* Particleboard core complies with factory warranty", "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
+    ("WD-70FG",  "FG / SCLC (Full Glass)",    84, [dict(kind="lite", w=24, h=66, top=7, stiles=True)]),
+    ("WD-80FG", "FG / SCLC + (Full Glass)",  96, [dict(kind="lite", w=24, h=78, top=7, stiles=True)]),
     ("WD-L",   "Bottom Louver",             84, [dict(kind="louver", w=24, h=18, bottom=8)]),
     ("WD-CO",  "Cutout Only (no kit)",      84, [dict(kind="cutout", w=10, h=10, top=10, lock=6.5)]),
 ]
@@ -43,10 +46,10 @@ HM = [
 
 def frac(x):
     """Inches with 1/8 fractions: 83.25 -> 83-1/4\" ; 0.625 -> 5/8\"."""
-    whole = int(x + 1e-9); rem = round((x - whole) * 8) / 8
-    if rem == 1: whole += 1; rem = 0
-    f = {0: "", .125: "1/8", .25: "1/4", .375: "3/8", .5: "1/2",
-         .625: "5/8", .75: "3/4", .875: "7/8"}[rem]
+    whole = int(x + 1e-9); n = round((x - whole) * 16)
+    if n == 16: whole += 1; n = 0
+    from math import gcd
+    f = "" if n == 0 else f"{n // gcd(n, 16)}/{16 // gcd(n, 16)}"
     if not f: return f'{whole}"'
     return f'{f}"' if whole == 0 else f'{whole}-{f}"'
 
@@ -83,16 +86,16 @@ def dim_v(y1, y2, x, text, ext_from=None, side="left", small=False):
                f'transform="rotate(-90 {tx} {(y1+y2)/2})">{text}</text>')
     return out
 
-def door_svg(code, name, nominal_h, openings, mat):
+def door_svg(code, name, nominal_h, openings, mat, extra=()):
     m = MAT[mat]; wood = mat == "WD"
     w, h, uc, bead = NET_W, nominal_h - m["undersize"], m["undercut"], m["bead"]
     dw, dh = w * S, h * S
     x0, y0 = PAD_L, PAD_T
-    floor = y0 + dh + uc * S
+    floor = y0 + dh + max(uc * S, GAP_MIN)
     W = PAD_L + dw + PAD_R
-    H = int(floor + 150)
+    H = int(floor + 215)
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
-         f'''<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+         f'''<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
 <line x1="0" y1="0" x2="0" y2="14" stroke="#8fb3d1" stroke-width="1"/></pattern>
@@ -125,7 +128,7 @@ def door_svg(code, name, nominal_h, openings, mat):
     p.append(f'<line x1="{x0-70}" y1="{floor}" x2="{x0+dw+70}" y2="{floor}" stroke="#222" stroke-width="1.6"/>')
     p.append(f'<text x="{x0+dw+70}" y="{floor+24}" class="lbl" text-anchor="end">FINISH FLOOR</text>')
     # head clearance line (mirror of the floor line)
-    head = y0 - TOP_CLR * S
+    head = y0 - max(TOP_CLR * S, GAP_MIN)
     p.append(f'<rect x="{x0-70}" y="{head-10}" width="{dw+140}" height="10" fill="url(#flr)"/>')
     p.append(f'<line x1="{x0-70}" y1="{head}" x2="{x0+dw+70}" y2="{head}" stroke="#222" stroke-width="1.6"/>')
 
@@ -133,7 +136,7 @@ def door_svg(code, name, nominal_h, openings, mat):
     hinge_pts = [5, 5 + (h - 15) / 2, h - 10] if nominal_h <= 90 else [5, 29, 53, h - 10]
     for hy in hinge_pts:
         p.append(f'<rect x="{x0-4}" y="{y0+hy*S}" width="5" height="{4.5*S}" fill="#666"/>')
-    ly, lx = floor - 38 * S, x0 + dw - 2.75 * S
+    ly, lx = y0 + dh - (38 - uc) * S, x0 + dw - 2.75 * S
     lever = [f'<circle cx="{lx}" cy="{ly}" r="6" fill="#666"/>',
              f'<rect x="{lx-26}" y="{ly-3}" width="26" height="6" rx="3" fill="#666"/>']
     p.append(f'<text x="{x0+6}" y="{y0+dh-8}" class="lbl">HINGE</text>')
@@ -176,7 +179,7 @@ def door_svg(code, name, nominal_h, openings, mat):
                 notes.append(f'Visible glass {frac(ow)} x {frac(oh)}')
                 cap = "VISIBLE GLASS"
             # bottom of visible glass above finish floor
-            gy = floor - (uc + vis_bottom) * S
+            gy = y0 + dh - vis_bottom * S
             p += dim_v(gy, floor, rx + 80, f'{frac(uc + vis_bottom)} AFF to glass', ext_from=ox + rw, side="right")
         elif kind == "louver":
             p.append(f'<rect x="{ox}" y="{oy}" width="{rw}" height="{rh}" class="louv"/>')
@@ -196,6 +199,8 @@ def door_svg(code, name, nominal_h, openings, mat):
         p += dim_v(oy, oy + rh, rx, frac(oh), ext_from=ox + rw + 2, side="right")
         if kind != "louver":
             p += dim_v(y0, oy, rx + 40, frac(top), ext_from=x0 + dw + 2, side="right")
+            # bottom of door to bottom of cutout / opening
+            p += dim_v(oy + rh, y0 + dh, rx + 40, frac(h - top - oh), ext_from=x0 + dw + 2, side="right")
         p += dim_h(ox, ox + rw, y0 - 26, frac(ow), ext_from=oy - 2)
         if o.get("stiles"):   # hinge stile + lock stile, in line with the opening width
             p += dim_h(x0, ox, y0 - 26, frac((ox - x0) / S), ext_from=y0 - 2)
@@ -212,6 +217,9 @@ def door_svg(code, name, nominal_h, openings, mat):
     p.append(f'<text x="{x0+dw/2}" y="{by+19}" class="name" text-anchor="middle">{name}</text>')
     if notes and (wood or True):
         p.append(f'<text x="{x0+dw/2}" y="{by+37}" class="note" text-anchor="middle">{notes[0]}</text>')
+    for i, t in enumerate(extra):
+        p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle">{t}</text>')
+    by += 17 * len(extra)
     nom = f"{int(NET_W//12+1)}/0 x {nominal_h//12}/{nominal_h%12}"
     p.append(f'<text x="{x0+dw/2}" y="{by+55}" class="sub" text-anchor="middle">'
              f'{m["name"]}  •  Nominal {nom}  •  Net {frac(w)} x {frac(h)}  •  {frac(uc)} undercut</text>')
@@ -224,8 +232,8 @@ def main(out):
         d = os.path.join(out, "wood" if mat == "WD" else "hollow_metal")
         os.makedirs(d, exist_ok=True)
         cards = []
-        for code, name, nh, ops in rows:
-            svg, W, H = door_svg(code, name, nh, ops, mat)
+        for code, name, nh, ops, *extra in rows:
+            svg, W, H = door_svg(code, name, nh, ops, mat, *extra)
             fn = code.replace("+", "plus")
             sp = os.path.join(d, fn + ".svg")
             open(sp, "w").write(svg)
@@ -244,7 +252,7 @@ def main(out):
                  f'<text x="30" y="46" style="font:bold 30px {FONT}">{title}</text>',
                  f'<text x="{SW-30}" y="34" text-anchor="end" style="font:13px {FONT};fill:#333">{spec}</text>',
                  f'<text x="{SW-30}" y="54" text-anchor="end" style="font:12px {FONT};fill:#777">'
-                 f'Viewed from push side  •  AFF = above finish floor  •  Verify before ordering</text>',
+                 f'Viewed from push side  •  AFF = above finish floor  •  Net height excludes undercut and top clearance (gaps shown enlarged)  •  Verify before ordering</text>',
                  f'<line x1="30" y1="66" x2="{SW-30}" y2="66" stroke="#222" stroke-width="2"/>']
         for i, (sp, W, H) in enumerate(cards):
             cx = (i % cols) * cw + (cw - W) / 2

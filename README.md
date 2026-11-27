@@ -6,12 +6,12 @@ Elevation drawings for stock wood and hollow metal doors. There's one image per 
 
 | Folder | What's in it |
 |---|---|
-| `wood/` | One PNG + SVG per wood elevation (WD-F, WD-NL, WD-V, WD-HG, WD-FG, WD-FG+, WD-L, WD-CO) |
+| `wood/` | One PNG + SVG per wood elevation (WD-F, WD-70NL, WD-70V, WD-70HG, WD-70HG-ADA, WD-70FG, WD-80FG, WD-L, WD-CO) |
 | `hollow_metal/` | One PNG + SVG per HM elevation (HM-F, HM-NL, HM-V, HM-HG, HM-FG, HM-FG+, HM-L) |
 | `sheets/` | Combined elevation sheets for each door type (PDF, PNG, SVG) |
 | `make_elevations.py` | Script that draws everything |
 
-`+` in a code is spelled `plus` in file names, e.g. `WD-FGplus.png`.
+`+` in a code is spelled `plus` in file names, e.g. `HM-FGplus.png`.
 
 ## Drawing conventions
 
@@ -35,4 +35,4 @@ python3 make_elevations.py .
 
 It needs Python 3 and `rsvg-convert` (librsvg).
 
-Some lite sizes are still placeholders and must be verified before ordering: WD-HG, WD-FG, WD-FG+, WD-L, WD-CO and all HM lites.
+Some lite sizes are still placeholders and must be verified before ordering: WD-70HG, WD-70FG, WD-80FG, WD-L, WD-CO and all HM lites.
