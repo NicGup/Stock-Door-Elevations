@@ -28,7 +28,20 @@ WOOD = [
     ("WD-70V",   "Vision Lite",               84, [dict(kind="lite", w=11.125, h=11.125, top=16)]),
     ("WD-70HG",  "Half Glass",                84, [dict(kind="lite", w=24, h=30, top=10, stiles=True)]),
     ("WD-70HG-ADA", "Half Glass ADA",          84, [dict(kind="lite", w=23.125, h=31.125, top=10.125, stiles=True)],
-        ["* Particleboard core complies with factory warranty", "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
+        [("* Particleboard core does not comply with factory warranty with 86 prep", "#c0392b"), "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
+    ("WD-70HG-ADA-FW1", "Half Glass ADA  -  19-1/2\" x 33\" cutout", 84,
+        [dict(kind="lite", w=19.5, h=33, top=8.25, stiles=True)],
+        ["* Particleboard core complies with factory warranty",
+         "* Visible lite 43\" above finish floor", ("* Not a stock Cleary glass size", "#c0392b")],
+        "WD-70HG-ADA (Factory warranty)"),
+    ("WD-70HG-ADA-FW2", "Half Glass ADA  -  19-1/2\" x 31\" cutout", 84,
+        [dict(kind="lite", w=19.5, h=31, top=10.25, stiles=True)],
+        ["* Particleboard core complies with factory warranty",
+         "* Visible lite 43\" above finish floor", ("* Not a stock Cleary glass size", "#c0392b")],
+        "WD-70HG-ADA (Factory warranty)"),
+    ("WD-68HG-ADA", "Half Glass ADA",        80, [dict(kind="lite", w=23.125, h=29.125, top=8.125, stiles=True)],
+        [("* Particleboard core does not comply with factory warranty with 86 prep", "#c0392b"),
+         "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
     ("WD-70FG",  "FG / SCLC (Full Glass)",    84, [dict(kind="lite", w=24, h=66, top=7, stiles=True)]),
     ("WD-80FG", "FG / SCLC + (Full Glass)",  96, [dict(kind="lite", w=24, h=78, top=7, stiles=True)]),
     ("WD-L",   "Bottom Louver",             84, [dict(kind="louver", w=24, h=18, bottom=8)]),
@@ -86,14 +99,14 @@ def dim_v(y1, y2, x, text, ext_from=None, side="left", small=False):
                f'transform="rotate(-90 {tx} {(y1+y2)/2})">{text}</text>')
     return out
 
-def door_svg(code, name, nominal_h, openings, mat, extra=()):
+def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
     m = MAT[mat]; wood = mat == "WD"
     w, h, uc, bead = NET_W, nominal_h - m["undersize"], m["undercut"], m["bead"]
     dw, dh = w * S, h * S
     x0, y0 = PAD_L, PAD_T
     floor = y0 + dh + max(uc * S, GAP_MIN)
     W = PAD_L + dw + PAD_R
-    H = int(floor + 215)
+    H = int(floor + 232)
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
          f'''<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
@@ -213,13 +226,22 @@ def door_svg(code, name, nominal_h, openings, mat, extra=()):
 
     p += lever
     by = floor + 85
-    p.append(f'<text x="{x0+dw/2}" y="{by}" class="code" text-anchor="middle">{code}</text>')
+    p.append(f'<text x="{x0+dw/2}" y="{by}" class="code" text-anchor="middle">{title or code}</text>')
     p.append(f'<text x="{x0+dw/2}" y="{by+19}" class="name" text-anchor="middle">{name}</text>')
     if notes and (wood or True):
         p.append(f'<text x="{x0+dw/2}" y="{by+37}" class="note" text-anchor="middle">{notes[0]}</text>')
-    for i, t in enumerate(extra):
-        p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle">{t}</text>')
-    by += 17 * len(extra)
+    lines = []
+    for t in extra:                 # a note is "text" or ("text", "#color")
+        t, col = (t, None) if isinstance(t, str) else t
+        if len(t) > 52:             # wrap long notes onto two lines
+            cut = t.rfind(" ", 0, len(t) // 2 + 6)
+            lines += [(t[:cut], col), ("   " + t[cut + 1:], col)]
+        else:
+            lines.append((t, col))
+    for i, (t, col) in enumerate(lines):
+        fill = f' fill="{col}" style="fill:{col}"' if col else ""
+        p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle"{fill}>{t}</text>')
+    by += 17 * len(lines)
     nom = f"{int(NET_W//12+1)}/0 x {nominal_h//12}/{nominal_h%12}"
     p.append(f'<text x="{x0+dw/2}" y="{by+55}" class="sub" text-anchor="middle">'
              f'{m["name"]}  •  Nominal {nom}  •  Net {frac(w)} x {frac(h)}  •  {frac(uc)} undercut</text>')
@@ -232,7 +254,7 @@ def main(out):
         d = os.path.join(out, "wood" if mat == "WD" else "hollow_metal")
         os.makedirs(d, exist_ok=True)
         cards = []
-        for code, name, nh, ops, *extra in rows:
+        for code, name, nh, ops, *extra in rows:   # extra = [notes, display title]
             svg, W, H = door_svg(code, name, nh, ops, mat, *extra)
             fn = code.replace("+", "plus")
             sp = os.path.join(d, fn + ".svg")

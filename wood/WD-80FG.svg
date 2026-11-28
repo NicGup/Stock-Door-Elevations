@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="564.5" height="875" viewBox="0 0 564.5 875">
+<svg xmlns="http://www.w3.org/2000/svg" width="564.5" height="892" viewBox="0 0 564.5 892">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -16,7 +16,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="875" fill="#fff"/>
+<rect width="564.5" height="892" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="571.5" class="door"/>
 <path d="M143.83333333333334,84 q6,190.5 -2,357.1875 t3,204.10714285714286" fill="none" stroke="#d9c39c" stroke-width=".8"/>
 <path d="M167.66666666666666,84 q6,190.5 -2,357.1875 t3,204.10714285714286" fill="none" stroke="#d9c39c" stroke-width=".8"/>

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2258.0" height="1838" viewBox="0 0 2258.0 1838">
-<rect width="2258.0" height="1838" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="2258.0" height="1872" viewBox="0 0 2258.0 1872">
+<rect width="2258.0" height="1872" fill="#fff"/>
 <text x="30" y="46" style="font:bold 30px DejaVu Sans, Arial, sans-serif">Stock Hollow Metal Door Elevations</text>
 <text x="2228.0" y="34" text-anchor="end" style="font:13px DejaVu Sans, Arial, sans-serif;fill:#333">Net width 35-3/4"  •  Net height = nominal less 7/8"  •  3/4" undercut  •  1/8" top clearance</text>
 <text x="2228.0" y="54" text-anchor="end" style="font:12px DejaVu Sans, Arial, sans-serif;fill:#777">Viewed from push side  •  AFF = above finish floor  •  Net height excludes undercut and top clearance (gaps shown enlarged)  •  Verify before ordering</text>
 <line x1="30" y1="66" x2="2228.0" y2="66" stroke="#222" stroke-width="2"/>
-<svg x="0.0" y="152" width="564.5" height="802" viewBox="0 0 564.5 802">
+<svg x="0.0" y="152" width="564.5" height="819" viewBox="0 0 564.5 819">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -22,7 +22,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="802" fill="#fff"/>
+<rect width="564.5" height="819" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="498.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="578.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="578.75" stroke="#999" stroke-width=".8"/>
@@ -58,7 +58,7 @@
 <text x="227.25" y="691.75" class="name" text-anchor="middle">Flush</text>
 <text x="227.25" y="727.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/8"  •  3/4" undercut</text>
 </svg>
-<svg x="564.5" y="152" width="564.5" height="802" viewBox="0 0 564.5 802">
+<svg x="564.5" y="152" width="564.5" height="819" viewBox="0 0 564.5 819">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -76,7 +76,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="802" fill="#fff"/>
+<rect width="564.5" height="819" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="498.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="578.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="578.75" stroke="#999" stroke-width=".8"/>
@@ -142,7 +142,7 @@
 <text x="227.25" y="709.75" class="note" text-anchor="middle">Visible glass 4" x 25"</text>
 <text x="227.25" y="727.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/8"  •  3/4" undercut</text>
 </svg>
-<svg x="1129.0" y="152" width="564.5" height="802" viewBox="0 0 564.5 802">
+<svg x="1129.0" y="152" width="564.5" height="819" viewBox="0 0 564.5 819">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -160,7 +160,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="802" fill="#fff"/>
+<rect width="564.5" height="819" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="498.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="578.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="578.75" stroke="#999" stroke-width=".8"/>
@@ -222,7 +222,7 @@
 <text x="227.25" y="709.75" class="note" text-anchor="middle">Visible glass 10" x 10"</text>
 <text x="227.25" y="727.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/8"  •  3/4" undercut</text>
 </svg>
-<svg x="1693.5" y="152" width="564.5" height="802" viewBox="0 0 564.5 802">
+<svg x="1693.5" y="152" width="564.5" height="819" viewBox="0 0 564.5 819">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -240,7 +240,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="802" fill="#fff"/>
+<rect width="564.5" height="819" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="498.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="578.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="578.75" stroke="#999" stroke-width=".8"/>
@@ -312,7 +312,7 @@
 <text x="227.25" y="709.75" class="note" text-anchor="middle">Visible glass 24" x 34"</text>
 <text x="227.25" y="727.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/8"  •  3/4" undercut</text>
 </svg>
-<svg x="0.0" y="1026" width="564.5" height="802" viewBox="0 0 564.5 802">
+<svg x="0.0" y="1043" width="564.5" height="819" viewBox="0 0 564.5 819">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -330,7 +330,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="802" fill="#fff"/>
+<rect width="564.5" height="819" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="498.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="578.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="578.75" stroke="#999" stroke-width=".8"/>
@@ -402,7 +402,7 @@
 <text x="227.25" y="709.75" class="note" text-anchor="middle">Visible glass 24" x 66"</text>
 <text x="227.25" y="727.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/8"  •  3/4" undercut</text>
 </svg>
-<svg x="564.5" y="954" width="564.5" height="874" viewBox="0 0 564.5 874">
+<svg x="564.5" y="971" width="564.5" height="891" viewBox="0 0 564.5 891">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -420,7 +420,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="874" fill="#fff"/>
+<rect width="564.5" height="891" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="570.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="650.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="650.75" stroke="#999" stroke-width=".8"/>
@@ -493,7 +493,7 @@
 <text x="227.25" y="781.75" class="note" text-anchor="middle">Visible glass 24" x 78"</text>
 <text x="227.25" y="799.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 8/0  •  Net 35-3/4" x 95-1/8"  •  3/4" undercut</text>
 </svg>
-<svg x="1129.0" y="1026" width="564.5" height="802" viewBox="0 0 564.5 802">
+<svg x="1129.0" y="1043" width="564.5" height="819" viewBox="0 0 564.5 819">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
 <path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
 <pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -511,7 +511,7 @@
 .code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
 .note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
 </style>
-<rect width="564.5" height="802" fill="#fff"/>
+<rect width="564.5" height="819" fill="#fff"/>
 <rect x="120" y="80" width="214.5" height="498.75" class="door"/>
 <line x1="123" y1="80" x2="123" y2="578.75" stroke="#999" stroke-width=".8"/>
 <line x1="331.5" y1="80" x2="331.5" y2="578.75" stroke="#999" stroke-width=".8"/>
