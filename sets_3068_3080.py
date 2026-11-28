@@ -82,13 +82,11 @@ def build(nominal, log):
             lite(net, f"{t}NL-6X21", "Narrow Lite", 6.125, 21.125, top=12.125, lock=6, core="pb_mineral", check_log=log),
             # 12-1/8" top rail fails both preps on a 6/8 door; 7-1/8" passes both
             lite(net, f"{t}NL-5X26", "Narrow Lite", 5.125, 26.125, top=7.125, lock=7, core="pb_mineral", check_log=log),
+            lite(net, f"{t}NL-5x26-ADA", "Narrow Lite", 5.125, 26.125, bottom=42, lock=8, core="pb_mineral", check_log=log),
             lite(net, f"{t}NL-7x31-ADA", "Narrow Lite", 7.125, 31.125, bottom=42, lock=8, core="pb_mineral", check_log=log),
             lite(net, f"{t}V", "Vision Lite", 11.125, 11.125, top=16, check_log=log),
-            lite(net, f"{t}HG", "Half Glass", 23.125, 29.125, top=6.3125, check_log=log),
-            lite(net, f"{t}HG-ADA", "Half Glass ADA", 23.125, 29.125, bottom=42, check_log=log),
             # non-stock: widest cutout at 43" AFF / 8-1/8" top rail that clears 3-1/4" for 86 and 161
-            lite(net, f"{t}HG-ADA-FW", 'Half Glass ADA  -  19-3/4" x 29-1/4" cutout', 19.75, 29.25, top=8,
-                 title=f"{t}HG-ADA FW 86 & 161", check_log=log),
+            lite(net, f"{t}HG-ADA", 'Half Glass ADA  -  19-3/4" x 29-1/4" cutout', 19.75, 29.25, top=8, check_log=log),
             lite(net, f"{t}FG", "FG / SCLC (Full Glass)", 24, 62, top=7, core="sclc", check_log=log),
             lite(net, f"{t}FG-Alt", "FG / SCLC (Full Glass)", 23.125, 59.125, top=7, core="sclc", check_log=log),
         ]
@@ -96,14 +94,11 @@ def build(nominal, log):
         rows += [
             lite(net, f"{t}NL-6X21", "Narrow Lite", 6.125, 21.125, top=12.125 + 12, lock=6, core="pb_mineral", check_log=log),
             lite(net, f"{t}NL-5X26", "Narrow Lite", 5.125, 26.125, top=12.125 + 12, lock=7, core="pb_mineral", check_log=log),
+            lite(net, f"{t}NL-5x26-ADA", "Narrow Lite", 5.125, 26.125, bottom=42, lock=8, core="pb_mineral", check_log=log),
             lite(net, f"{t}NL-7x31-ADA", "Narrow Lite", 7.125, 31.125, bottom=42, lock=8, core="pb_mineral", check_log=log),
             lite(net, f"{t}V", "Vision Lite", 11.125, 11.125, top=16 + 12, check_log=log),
             lite(net, f"{t}HG", "Half Glass", 24.125, 36.125, top=13.125, check_log=log),
-            lite(net, f"{t}HG-ADA", "Half Glass ADA", 23.125, 35.125, bottom=42, check_log=log),
-            lite(net, f"{t}HG-ADA-FW", 'Half Glass ADA  -  17-1/8" x 23-1/8" cutout', 17.125, 23.125, bottom=42,
-                 title=f"{t}HG-ADA FW 86 & 161", check_log=log),
-            lite(net, f"{t}HG-ADA-FW-ALT", 'Half Glass ADA  -  19-1/2" x 33-1/8" cutout', 19.5, 33.125, top=20.125,
-                 title=f"{t}HG-ADA FW 86 & 161 ALT", check_log=log),
+            lite(net, f"{t}HG-ADA", 'Half Glass ADA  -  19-1/2" x 33-1/8" cutout', 19.5, 33.125, top=20.125, check_log=log),
             lite(net, f"{t}FG", "FG / SCLC (Full Glass)", 24, 78, top=7, core="sclc", check_log=log),
             lite(net, f"{t}FG-Alt", "FG / SCLC (Full Glass)", 24, 66, bottom=14.25, core="sclc", check_log=log),
         ]
