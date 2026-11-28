@@ -26,9 +26,11 @@ WOOD = [
     ("WD-F",   "Flush",                     84, []),
     ("WD-70NL",  "Narrow Lite",               84, [dict(kind="lite", w=6.125, h=21.125, top=12, lock=7)]),
     ("WD-70V",   "Vision Lite",               84, [dict(kind="lite", w=11.125, h=11.125, top=16)]),
-    ("WD-70HG",  "Half Glass",                84, [dict(kind="lite", w=24, h=30, top=10, stiles=True)]),
+    ("WD-70HG",  "Half Glass",                84, [dict(kind="lite", w=24, h=30, top=7.125, stiles=True)],
+        ["* Particleboard core complies with factory warranty for 86 & 161 prep",
+         "* Stock Cleary glass size", ("* Not ADA compliant", "#c0392b")]),
     ("WD-70HG-ADA", "Half Glass ADA",          84, [dict(kind="lite", w=23.125, h=31.125, top=10.125, stiles=True)],
-        [("* Particleboard core does not comply with factory warranty with 86 prep", "#c0392b"), "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
+        [("* Particleboard core does not comply with factory warranty with 86 or 161 prep", "#c0392b"), "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
     ("WD-70HG-ADA-FW-161-only", "Half Glass ADA  -  22-1/8\" x 34-7/16\" cutout", 84,
         [dict(kind="lite", w=22.125, h=34.4375, top=6.8125, stiles=True)],
         [[("* Particleboard core complies with factory warranty", None)],
@@ -243,11 +245,11 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
             lines.append((t, col))
     for i, (t, col) in enumerate(lines):
         if col == "segs":
-            spans = "".join((f'<tspan style="fill:{c}">{x}</tspan>' if c else f'<tspan>{x}</tspan>') for x, c in ((x.replace(' ', '&#160;'), c) for x, c in t))
+            spans = "".join((f'<tspan style="fill:{c}">{x}</tspan>' if c else f'<tspan>{x}</tspan>') for x, c in ((x.replace('&', '&amp;').replace(' ', '&#160;'), c) for x, c in t))
             p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle" xml:space="preserve">{spans}</text>')
             continue
         fill = f' fill="{col}" style="fill:{col}"' if col else ""
-        p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle"{fill}>{t}</text>')
+        p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle"{fill}>{t.replace("&", "&amp;")}</text>')
     by += 17 * len(lines)
     nom = f"{int(NET_W//12+1)}/0 x {nominal_h//12}/{nominal_h%12}"
     p.append(f'<text x="{x0+dw/2}" y="{by+55}" class="sub" text-anchor="middle">'
