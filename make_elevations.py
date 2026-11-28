@@ -275,9 +275,14 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
     return "\n".join(p), W, H
 
 def main(out):
+    from sets_3068_3080 import WOOD68, WOOD80
     os.makedirs(out, exist_ok=True)
-    for mat, rows in (("WD", WOOD), ("HM", HM)):
-        d = os.path.join(out, "wood" if mat == "WD" else "hollow_metal")
+    SETS = [("WD", WOOD, "wood", "Stock Wood Door Elevations", "WD_elevation_sheet"),
+            ("WD", WOOD68, "wood_3068", "Stock Wood Door Elevations  -  3/0 x 6/8", "WD_3068_elevation_sheet"),
+            ("WD", WOOD80, "wood_3080", "Stock Wood Door Elevations  -  3/0 x 8/0", "WD_3080_elevation_sheet"),
+            ("HM", HM, "hollow_metal", "Stock Hollow Metal Door Elevations", "HM_elevation_sheet")]
+    for mat, rows, folder, title, sheet_name in SETS:
+        d = os.path.join(out, folder)
         os.makedirs(d, exist_ok=True)
         cards = []
         for code, name, nh, ops, *extra in rows:   # extra = [notes, display title]
@@ -291,7 +296,6 @@ def main(out):
         cw = max(c[1] for c in cards); ch = max(c[2] for c in cards)
         nrows = (len(cards) + cols - 1) // cols
         SW, SH = cw * cols, ch * nrows + 90
-        title = "Stock Wood Door Elevations" if mat == "WD" else "Stock Hollow Metal Door Elevations"
         m = MAT[mat]
         spec = (f'Net width {frac(NET_W)}  •  Net height = nominal less {frac(m["undersize"])}  •  '
                 f'{frac(m["undercut"])} undercut  •  {frac(TOP_CLR)} top clearance' + (f'  •  {frac(m["bead"])} wood bead' if m["bead"] else ""))
@@ -309,7 +313,7 @@ def main(out):
             parts.append(f'<svg x="{cx}" y="{cy}" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{inner}</svg>')
         parts.append("</svg>")
         os.makedirs(os.path.join(out, "sheets"), exist_ok=True)
-        sheet = os.path.join(out, "sheets", f"{mat}_elevation_sheet.svg")
+        sheet = os.path.join(out, "sheets", f"{sheet_name}.svg")
         open(sheet, "w").write("\n".join(parts))
         subprocess.run(["rsvg-convert", "-f", "pdf", "-o", sheet[:-4] + ".pdf", sheet], check=True)
         subprocess.run(["rsvg-convert", "-z", "1.2", "-o", sheet[:-4] + ".png", sheet], check=True)
