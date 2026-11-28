@@ -277,7 +277,7 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
 def main(out):
     from sets_3068_3080 import WOOD68, WOOD80
     os.makedirs(out, exist_ok=True)
-    SETS = [("WD", WOOD, "wood", "Stock Wood Door Elevations", "WD_elevation_sheet"),
+    SETS = [("WD", WOOD, "wood", "Stock Wood Door Elevations  -  3/0 x 7/0", "WD_3070_elevation_sheet"),
             ("WD", WOOD68, "wood_3068", "Stock Wood Door Elevations  -  3/0 x 6/8", "WD_3068_elevation_sheet"),
             ("WD", WOOD80, "wood_3080", "Stock Wood Door Elevations  -  3/0 x 8/0", "WD_3080_elevation_sheet"),
             ("HM", HM, "hollow_metal", "Stock Hollow Metal Door Elevations", "HM_elevation_sheet")]
