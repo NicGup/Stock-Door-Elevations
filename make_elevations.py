@@ -63,7 +63,7 @@ WOOD = [
     ("WD-80FG", "FG / SCLC + (Full Glass)",  96, [dict(kind="lite", w=24, h=78, top=7, stiles=True)]),
     ("WD-L",   "Bottom Louver",             84, [dict(kind="louver", w=24, h=24, bottom=8.75, stiles=True)]),
     ("WD-L-Alt", "Bottom Louver",           84, [dict(kind="louver", w=24, h=18, bottom=14.75, stiles=True)]),
-    ("WD-CO",  "Cutout Only (no kit)",      84, [dict(kind="cutout", w=10, h=10, top=10, lock=6.5)]),
+    ("WD-CO",  "Cutout Only (no kit)",      84, [dict(kind="cutout", w=22, h=62, top=10, varies=True, no_rails=True)]),
 ]
 HM = [
     ("HM-F",   "Flush",                     84, []),
@@ -223,16 +223,18 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
             p += dim_v(oy + rh, y0 + dh, rx + 40, frac(h - top - oh), ext_from=ox + rw, side="right")
         else:
             p.append(f'<rect x="{ox}" y="{oy}" width="{rw}" height="{rh}" class="cut"/>')
-            notes.append(f'Cutout {frac(ow)} x {frac(oh)} (size per order, no glass)')
+            notes.append('Cutout size varies (per order, no glass)' if o.get("varies")
+                         else f'Cutout {frac(ow)} x {frac(oh)} (size per order, no glass)')
             cap = "CUTOUT"
 
         # opening size + location
-        p += dim_v(oy, oy + rh, rx, frac(oh), ext_from=ox + rw + 2, side="right")
-        if kind != "louver":
+        wtxt, htxt = ("VARIES", "VARIES") if o.get("varies") else (frac(ow), frac(oh))
+        p += dim_v(oy, oy + rh, rx, htxt, ext_from=ox + rw + 2, side="right")
+        if kind != "louver" and not o.get("no_rails"):
             p += dim_v(y0, oy, rx + 40, frac(top), ext_from=x0 + dw + 2, side="right")
             # bottom of door to bottom of cutout / opening
             p += dim_v(oy + rh, y0 + dh, rx + 40, frac(h - top - oh), ext_from=x0 + dw + 2, side="right")
-        p += dim_h(ox, ox + rw, y0 - 26, frac(ow), ext_from=oy - 2)
+        p += dim_h(ox, ox + rw, y0 - 26, wtxt, ext_from=oy - 2)
         if o.get("stiles"):   # hinge stile + lock stile, in line with the opening width
             p += dim_h(x0, ox, y0 - 26, frac((ox - x0) / S), ext_from=y0 - 2)
             p += dim_h(ox + rw, x0 + dw, y0 - 26, frac((x0 + dw - ox - rw) / S), ext_from=y0 - 2)

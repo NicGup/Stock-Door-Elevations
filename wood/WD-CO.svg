@@ -52,32 +52,20 @@
 <line x1="98" y1="55" x2="98" y2="71" class="dim" marker-end="url(#a)"/>
 <line x1="98" y1="96" x2="98" y2="80" class="dim" marker-end="url(#a)"/>
 <text x="90" y="65" class="dt" text-anchor="end">1/8" TOP</text>
-<rect x="235.5" y="140.0" width="60.0" height="60.0" class="cut"/>
-<line x1="297.5" y1="140.0" x2="367.5" y2="140.0" class="ext"/>
-<line x1="297.5" y1="200.0" x2="367.5" y2="200.0" class="ext"/>
-<line x1="362.5" y1="140.0" x2="362.5" y2="200.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="368.5" y="170.0" class="dt" text-anchor="middle" transform="rotate(-90 368.5 170.0)">10"</text>
-<line x1="336.5" y1="80" x2="407.5" y2="80" class="ext"/>
-<line x1="336.5" y1="140.0" x2="407.5" y2="140.0" class="ext"/>
-<line x1="402.5" y1="80" x2="402.5" y2="140.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="110.0" class="dt" text-anchor="middle" transform="rotate(-90 408.5 110.0)">10"</text>
-<line x1="336.5" y1="200.0" x2="407.5" y2="200.0" class="ext"/>
-<line x1="336.5" y1="579.5" x2="407.5" y2="579.5" class="ext"/>
-<line x1="402.5" y1="200.0" x2="402.5" y2="579.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="389.75" class="dt" text-anchor="middle" transform="rotate(-90 408.5 389.75)">63-1/4"</text>
-<line x1="235.5" y1="138.0" x2="235.5" y2="49" class="ext"/>
-<line x1="295.5" y1="138.0" x2="295.5" y2="49" class="ext"/>
-<line x1="235.5" y1="54" x2="295.5" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="265.5" y="49" class="dt" text-anchor="middle">10"</text>
-<line x1="295.5" y1="78" x2="295.5" y2="25" class="ext"/>
-<line x1="334.5" y1="78" x2="334.5" y2="25" class="ext"/>
-<line x1="295.5" y1="30" x2="334.5" y2="30" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="315.0" y="25" class="dt" text-anchor="middle">6-1/2"</text>
-<text x="265.5" y="215.0" class="lbl" text-anchor="middle">CUTOUT</text>
+<rect x="161.25" y="140.0" width="132.0" height="372.0" class="cut"/>
+<line x1="295.25" y1="140.0" x2="367.5" y2="140.0" class="ext"/>
+<line x1="295.25" y1="512.0" x2="367.5" y2="512.0" class="ext"/>
+<line x1="362.5" y1="140.0" x2="362.5" y2="512.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="368.5" y="326.0" class="dt" text-anchor="middle" transform="rotate(-90 368.5 326.0)">VARIES</text>
+<line x1="161.25" y1="138.0" x2="161.25" y2="49" class="ext"/>
+<line x1="293.25" y1="138.0" x2="293.25" y2="49" class="ext"/>
+<line x1="161.25" y1="54" x2="293.25" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="227.25" y="49" class="dt" text-anchor="middle">VARIES</text>
+<text x="227.25" y="527.0" class="lbl" text-anchor="middle">CUTOUT</text>
 <circle cx="318.0" cy="355.25" r="6" fill="#666"/>
 <rect x="292.0" y="352.25" width="26" height="6" rx="3" fill="#666"/>
 <text x="227.25" y="673.5" class="code" text-anchor="middle">WD-CO</text>
 <text x="227.25" y="692.5" class="name" text-anchor="middle">Cutout Only (no kit)</text>
-<text x="227.25" y="710.5" class="note" text-anchor="middle">Cutout 10" x 10" (size per order, no glass)</text>
+<text x="227.25" y="710.5" class="note" text-anchor="middle">Cutout size varies (per order, no glass)</text>
 <text x="227.25" y="728.5" class="sub" text-anchor="middle">Wood  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/4"  •  5/8" undercut</text>
 </svg>

@@ -35,4 +35,4 @@ python3 make_elevations.py .
 
 It needs Python 3 and `rsvg-convert` (librsvg).
 
-Some sizes are still placeholders and must be verified before ordering: WD-80FG, WD-CO and all HM lites and louvers.
+Some sizes are still placeholders and must be verified before ordering: WD-80FG and all HM lites and louvers.
