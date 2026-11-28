@@ -53,36 +53,36 @@
 <line x1="98" y1="55" x2="98" y2="71" class="dim" marker-end="url(#a)"/>
 <line x1="98" y1="96" x2="98" y2="80" class="dim" marker-end="url(#a)"/>
 <text x="90" y="65" class="dt" text-anchor="end">1/8" TOP</text>
-<rect x="261.75" y="152.75" width="30.75" height="156.75" class="bead"/>
-<rect x="264.0" y="155.0" width="26.25" height="152.25" class="glass"/>
-<rect x="264.0" y="155.0" width="26.25" height="152.25" fill="url(#glass)" opacity=".7"/>
-<rect x="264.0" y="155.0" width="26.25" height="152.25" fill="none" stroke="#222" stroke-width=".8"/>
-<rect x="261.75" y="152.75" width="30.75" height="156.75" class="cutln"/>
-<line x1="292.5" y1="307.25" x2="447.5" y2="307.25" class="ext"/>
+<rect x="261.75" y="224.75" width="30.75" height="156.75" class="bead"/>
+<rect x="264.0" y="227.0" width="26.25" height="152.25" class="glass"/>
+<rect x="264.0" y="227.0" width="26.25" height="152.25" fill="url(#glass)" opacity=".7"/>
+<rect x="264.0" y="227.0" width="26.25" height="152.25" fill="none" stroke="#222" stroke-width=".8"/>
+<rect x="261.75" y="224.75" width="30.75" height="156.75" class="cutln"/>
+<line x1="292.5" y1="379.25" x2="447.5" y2="379.25" class="ext"/>
 <line x1="292.5" y1="660.5" x2="447.5" y2="660.5" class="ext"/>
-<line x1="442.5" y1="307.25" x2="442.5" y2="660.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="448.5" y="483.875" class="dt" text-anchor="middle" transform="rotate(-90 448.5 483.875)">58" AFF to glass</text>
-<line x1="294.5" y1="152.75" x2="367.5" y2="152.75" class="ext"/>
-<line x1="294.5" y1="309.5" x2="367.5" y2="309.5" class="ext"/>
-<line x1="362.5" y1="152.75" x2="362.5" y2="309.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="368.5" y="231.125" class="dt" text-anchor="middle" transform="rotate(-90 368.5 231.125)">26-1/8"</text>
+<line x1="442.5" y1="379.25" x2="442.5" y2="660.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="448.5" y="519.875" class="dt" text-anchor="middle" transform="rotate(-90 448.5 519.875)">46" AFF to glass</text>
+<line x1="294.5" y1="224.75" x2="367.5" y2="224.75" class="ext"/>
+<line x1="294.5" y1="381.5" x2="367.5" y2="381.5" class="ext"/>
+<line x1="362.5" y1="224.75" x2="362.5" y2="381.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="368.5" y="303.125" class="dt" text-anchor="middle" transform="rotate(-90 368.5 303.125)">26-1/8"</text>
 <line x1="336.5" y1="80" x2="407.5" y2="80" class="ext"/>
-<line x1="336.5" y1="152.75" x2="407.5" y2="152.75" class="ext"/>
-<line x1="402.5" y1="80" x2="402.5" y2="152.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="116.375" class="dt" text-anchor="middle" transform="rotate(-90 408.5 116.375)">12-1/8"</text>
-<line x1="336.5" y1="309.5" x2="407.5" y2="309.5" class="ext"/>
+<line x1="336.5" y1="224.75" x2="407.5" y2="224.75" class="ext"/>
+<line x1="402.5" y1="80" x2="402.5" y2="224.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="152.375" class="dt" text-anchor="middle" transform="rotate(-90 408.5 152.375)">24-1/8"</text>
+<line x1="336.5" y1="381.5" x2="407.5" y2="381.5" class="ext"/>
 <line x1="336.5" y1="651.5" x2="407.5" y2="651.5" class="ext"/>
-<line x1="402.5" y1="309.5" x2="402.5" y2="651.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="480.5" class="dt" text-anchor="middle" transform="rotate(-90 408.5 480.5)">57"</text>
-<line x1="261.75" y1="150.75" x2="261.75" y2="49" class="ext"/>
-<line x1="292.5" y1="150.75" x2="292.5" y2="49" class="ext"/>
+<line x1="402.5" y1="381.5" x2="402.5" y2="651.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="516.5" class="dt" text-anchor="middle" transform="rotate(-90 408.5 516.5)">45"</text>
+<line x1="261.75" y1="222.75" x2="261.75" y2="49" class="ext"/>
+<line x1="292.5" y1="222.75" x2="292.5" y2="49" class="ext"/>
 <line x1="261.75" y1="54" x2="292.5" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="277.125" y="49" class="dt" text-anchor="middle">5-1/8"</text>
 <line x1="292.5" y1="78" x2="292.5" y2="25" class="ext"/>
 <line x1="334.5" y1="78" x2="334.5" y2="25" class="ext"/>
 <line x1="292.5" y1="30" x2="334.5" y2="30" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="313.5" y="25" class="dt" text-anchor="middle">7"</text>
-<text x="277.125" y="324.5" class="lbl" text-anchor="middle">CUTOUT</text>
+<text x="277.125" y="396.5" class="lbl" text-anchor="middle">CUTOUT</text>
 <circle cx="318.0" cy="427.25" r="6" fill="#666"/>
 <rect x="292.0" y="424.25" width="26" height="6" rx="3" fill="#666"/>
 <text x="227.25" y="745.5" class="code" text-anchor="middle">WD-80NL-5X26</text>

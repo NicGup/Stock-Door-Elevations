@@ -94,14 +94,16 @@ def build(nominal, log):
         ]
     else:
         rows += [
-            lite(net, f"{t}NL-6X21", "Narrow Lite", 6.125, 21.125, top=12.125, lock=6, core="pb_mineral", check_log=log),
-            lite(net, f"{t}NL-5X26", "Narrow Lite", 5.125, 26.125, top=12.125, lock=7, core="pb_mineral", check_log=log),
+            lite(net, f"{t}NL-6X21", "Narrow Lite", 6.125, 21.125, top=12.125 + 12, lock=6, core="pb_mineral", check_log=log),
+            lite(net, f"{t}NL-5X26", "Narrow Lite", 5.125, 26.125, top=12.125 + 12, lock=7, core="pb_mineral", check_log=log),
             lite(net, f"{t}NL-7x31-ADA", "Narrow Lite", 7.125, 31.125, bottom=42, lock=8, core="pb_mineral", check_log=log),
-            lite(net, f"{t}V", "Vision Lite", 11.125, 11.125, top=16, check_log=log),
-            lite(net, f"{t}HG", "Half Glass", 24, 30, top=7.125, check_log=log),
+            lite(net, f"{t}V", "Vision Lite", 11.125, 11.125, top=16 + 12, check_log=log),
+            lite(net, f"{t}HG", "Half Glass", 24.125, 36.125, top=13.125, check_log=log),
             lite(net, f"{t}HG-ADA", "Half Glass ADA", 23.125, 35.125, bottom=42, check_log=log),
             lite(net, f"{t}HG-ADA-FW", 'Half Glass ADA  -  17-1/8" x 23-1/8" cutout', 17.125, 23.125, bottom=42,
                  title=f"{t}HG-ADA FW 86 & 161", check_log=log),
+            lite(net, f"{t}HG-ADA-FW-ALT", 'Half Glass ADA  -  19-1/2" x 33-1/8" cutout', 19.5, 33.125, top=20.125,
+                 title=f"{t}HG-ADA FW 86 & 161 ALT", check_log=log),
             lite(net, f"{t}FG", "FG / SCLC (Full Glass)", 24, 78, top=7, core="sclc", check_log=log),
             lite(net, f"{t}FG-Alt", "FG / SCLC (Full Glass)", 24, 66, bottom=14.25, core="sclc", check_log=log),
         ]
