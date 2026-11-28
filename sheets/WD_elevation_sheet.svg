@@ -494,51 +494,52 @@
 <line x1="98" y1="55" x2="98" y2="71" class="dim" marker-end="url(#a)"/>
 <line x1="98" y1="96" x2="98" y2="80" class="dim" marker-end="url(#a)"/>
 <text x="90" y="65" class="dt" text-anchor="end">1/8" TOP</text>
-<rect x="168.75" y="129.5" width="117.0" height="198.0" class="bead"/>
-<rect x="171.0" y="131.75" width="112.5" height="193.5" class="glass"/>
-<rect x="171.0" y="131.75" width="112.5" height="193.5" fill="url(#glass)" opacity=".7"/>
-<rect x="171.0" y="131.75" width="112.5" height="193.5" fill="none" stroke="#222" stroke-width=".8"/>
-<rect x="168.75" y="129.5" width="117.0" height="198.0" class="cutln"/>
-<line x1="285.75" y1="325.25" x2="447.5" y2="325.25" class="ext"/>
-<line x1="285.75" y1="588.5" x2="447.5" y2="588.5" class="ext"/>
+<rect x="160.875" y="120.875" width="132.75" height="206.625" class="bead"/>
+<rect x="163.125" y="123.125" width="128.25" height="202.125" class="glass"/>
+<rect x="163.125" y="123.125" width="128.25" height="202.125" fill="url(#glass)" opacity=".7"/>
+<rect x="163.125" y="123.125" width="128.25" height="202.125" fill="none" stroke="#222" stroke-width=".8"/>
+<rect x="160.875" y="120.875" width="132.75" height="206.625" class="cutln"/>
+<line x1="293.625" y1="325.25" x2="447.5" y2="325.25" class="ext"/>
+<line x1="293.625" y1="588.5" x2="447.5" y2="588.5" class="ext"/>
 <line x1="442.5" y1="325.25" x2="442.5" y2="588.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="448.5" y="456.875" class="dt" text-anchor="middle" transform="rotate(-90 448.5 456.875)">43" AFF to glass</text>
-<line x1="287.75" y1="129.5" x2="367.5" y2="129.5" class="ext"/>
-<line x1="287.75" y1="327.5" x2="367.5" y2="327.5" class="ext"/>
-<line x1="362.5" y1="129.5" x2="362.5" y2="327.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="368.5" y="228.5" class="dt" text-anchor="middle" transform="rotate(-90 368.5 228.5)">33"</text>
+<line x1="295.625" y1="120.875" x2="367.5" y2="120.875" class="ext"/>
+<line x1="295.625" y1="327.5" x2="367.5" y2="327.5" class="ext"/>
+<line x1="362.5" y1="120.875" x2="362.5" y2="327.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="368.5" y="224.1875" class="dt" text-anchor="middle" transform="rotate(-90 368.5 224.1875)">34-7/16"</text>
 <line x1="336.5" y1="80" x2="407.5" y2="80" class="ext"/>
-<line x1="336.5" y1="129.5" x2="407.5" y2="129.5" class="ext"/>
-<line x1="402.5" y1="80" x2="402.5" y2="129.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="104.75" class="dt" text-anchor="middle" transform="rotate(-90 408.5 104.75)">8-1/4"</text>
+<line x1="336.5" y1="120.875" x2="407.5" y2="120.875" class="ext"/>
+<line x1="402.5" y1="80" x2="402.5" y2="120.875" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="104.4375" class="dt">6-13/16"</text>
 <line x1="336.5" y1="327.5" x2="407.5" y2="327.5" class="ext"/>
 <line x1="336.5" y1="579.5" x2="407.5" y2="579.5" class="ext"/>
 <line x1="402.5" y1="327.5" x2="402.5" y2="579.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="408.5" y="453.5" class="dt" text-anchor="middle" transform="rotate(-90 408.5 453.5)">42"</text>
-<line x1="168.75" y1="127.5" x2="168.75" y2="49" class="ext"/>
-<line x1="285.75" y1="127.5" x2="285.75" y2="49" class="ext"/>
-<line x1="168.75" y1="54" x2="285.75" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="227.25" y="49" class="dt" text-anchor="middle">19-1/2"</text>
+<line x1="160.875" y1="118.875" x2="160.875" y2="49" class="ext"/>
+<line x1="293.625" y1="118.875" x2="293.625" y2="49" class="ext"/>
+<line x1="160.875" y1="54" x2="293.625" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="227.25" y="49" class="dt" text-anchor="middle">22-1/8"</text>
 <line x1="120" y1="78" x2="120" y2="49" class="ext"/>
-<line x1="168.75" y1="78" x2="168.75" y2="49" class="ext"/>
-<line x1="120" y1="54" x2="168.75" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="144.375" y="49" class="dt" text-anchor="middle">8-1/8"</text>
-<line x1="285.75" y1="78" x2="285.75" y2="49" class="ext"/>
+<line x1="160.875" y1="78" x2="160.875" y2="49" class="ext"/>
+<line x1="120" y1="54" x2="160.875" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="140.4375" y="49" class="dt" text-anchor="middle">6-13/16"</text>
+<line x1="293.625" y1="78" x2="293.625" y2="49" class="ext"/>
 <line x1="334.5" y1="78" x2="334.5" y2="49" class="ext"/>
-<line x1="285.75" y1="54" x2="334.5" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="310.125" y="49" class="dt" text-anchor="middle">8-1/8"</text>
-<text x="144.375" y="36" class="lbl" text-anchor="middle">HINGE STILE</text>
-<text x="310.125" y="36" class="lbl" text-anchor="middle">LOCK STILE</text>
+<line x1="293.625" y1="54" x2="334.5" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="314.0625" y="49" class="dt" text-anchor="middle">6-13/16"</text>
+<text x="140.4375" y="36" class="lbl" text-anchor="middle">HINGE STILE</text>
+<text x="314.0625" y="36" class="lbl" text-anchor="middle">LOCK STILE</text>
 <text x="227.25" y="342.5" class="lbl" text-anchor="middle">CUTOUT</text>
 <circle cx="318.0" cy="355.25" r="6" fill="#666"/>
 <rect x="292.0" y="352.25" width="26" height="6" rx="3" fill="#666"/>
-<text x="227.25" y="673.5" class="code" text-anchor="middle">WD-70HG-ADA (Factory warranty)</text>
-<text x="227.25" y="692.5" class="name" text-anchor="middle">Half Glass ADA  -  19-1/2" x 33" cutout</text>
-<text x="227.25" y="710.5" class="note" text-anchor="middle">Exposed glass 18-3/4" x 32-1/4"  (cutout less 3/4")</text>
-<text x="227.25" y="728.5" class="note" text-anchor="middle">* Particleboard core complies with factory warranty</text>
-<text x="227.25" y="745.5" class="note" text-anchor="middle">* Visible lite 43" above finish floor</text>
-<text x="227.25" y="762.5" class="note" text-anchor="middle" fill="#c0392b" style="fill:#c0392b">* Not a stock Cleary glass size</text>
-<text x="227.25" y="779.5" class="sub" text-anchor="middle">Wood  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/4"  •  5/8" undercut</text>
+<text x="227.25" y="673.5" class="code" text-anchor="middle">WD-70HG-ADA FW 161 only</text>
+<text x="227.25" y="692.5" class="name" text-anchor="middle">Half Glass ADA  -  22-1/8" x 34-7/16" cutout</text>
+<text x="227.25" y="710.5" class="note" text-anchor="middle">Exposed glass 21-3/8" x 33-11/16"  (cutout less 3/4")</text>
+<text x="227.25" y="728.5" class="note" text-anchor="middle" xml:space="preserve"><tspan>*&#160;Particleboard&#160;core&#160;complies&#160;with&#160;factory&#160;warranty</tspan></text>
+<text x="227.25" y="745.5" class="note" text-anchor="middle" xml:space="preserve"><tspan>with&#160;161&#160;prep,&#160;</tspan><tspan style="fill:#c0392b">but&#160;not&#160;86&#160;prep</tspan></text>
+<text x="227.25" y="762.5" class="note" text-anchor="middle">* Visible lite 43" above finish floor</text>
+<text x="227.25" y="779.5" class="note" text-anchor="middle" fill="#c0392b" style="fill:#c0392b">* Not a stock Cleary glass size</text>
+<text x="227.25" y="796.5" class="sub" text-anchor="middle">Wood  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/4"  •  5/8" undercut</text>
 </svg>
 <svg x="1129.0" y="1044" width="564.5" height="820" viewBox="0 0 564.5 820">
 <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -594,29 +595,29 @@
 <line x1="98" y1="55" x2="98" y2="71" class="dim" marker-end="url(#a)"/>
 <line x1="98" y1="96" x2="98" y2="80" class="dim" marker-end="url(#a)"/>
 <text x="90" y="65" class="dt" text-anchor="end">1/8" TOP</text>
-<rect x="168.75" y="141.5" width="117.0" height="186.0" class="bead"/>
-<rect x="171.0" y="143.75" width="112.5" height="181.5" class="glass"/>
-<rect x="171.0" y="143.75" width="112.5" height="181.5" fill="url(#glass)" opacity=".7"/>
-<rect x="171.0" y="143.75" width="112.5" height="181.5" fill="none" stroke="#222" stroke-width=".8"/>
-<rect x="168.75" y="141.5" width="117.0" height="186.0" class="cutln"/>
+<rect x="168.75" y="128.75" width="117.0" height="198.75" class="bead"/>
+<rect x="171.0" y="131.0" width="112.5" height="194.25" class="glass"/>
+<rect x="171.0" y="131.0" width="112.5" height="194.25" fill="url(#glass)" opacity=".7"/>
+<rect x="171.0" y="131.0" width="112.5" height="194.25" fill="none" stroke="#222" stroke-width=".8"/>
+<rect x="168.75" y="128.75" width="117.0" height="198.75" class="cutln"/>
 <line x1="285.75" y1="325.25" x2="447.5" y2="325.25" class="ext"/>
 <line x1="285.75" y1="588.5" x2="447.5" y2="588.5" class="ext"/>
 <line x1="442.5" y1="325.25" x2="442.5" y2="588.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="448.5" y="456.875" class="dt" text-anchor="middle" transform="rotate(-90 448.5 456.875)">43" AFF to glass</text>
-<line x1="287.75" y1="141.5" x2="367.5" y2="141.5" class="ext"/>
+<line x1="287.75" y1="128.75" x2="367.5" y2="128.75" class="ext"/>
 <line x1="287.75" y1="327.5" x2="367.5" y2="327.5" class="ext"/>
-<line x1="362.5" y1="141.5" x2="362.5" y2="327.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="368.5" y="234.5" class="dt" text-anchor="middle" transform="rotate(-90 368.5 234.5)">31"</text>
+<line x1="362.5" y1="128.75" x2="362.5" y2="327.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="368.5" y="228.125" class="dt" text-anchor="middle" transform="rotate(-90 368.5 228.125)">33-1/8"</text>
 <line x1="336.5" y1="80" x2="407.5" y2="80" class="ext"/>
-<line x1="336.5" y1="141.5" x2="407.5" y2="141.5" class="ext"/>
-<line x1="402.5" y1="80" x2="402.5" y2="141.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="110.75" class="dt" text-anchor="middle" transform="rotate(-90 408.5 110.75)">10-1/4"</text>
+<line x1="336.5" y1="128.75" x2="407.5" y2="128.75" class="ext"/>
+<line x1="402.5" y1="80" x2="402.5" y2="128.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="108.375" class="dt">8-1/8"</text>
 <line x1="336.5" y1="327.5" x2="407.5" y2="327.5" class="ext"/>
 <line x1="336.5" y1="579.5" x2="407.5" y2="579.5" class="ext"/>
 <line x1="402.5" y1="327.5" x2="402.5" y2="579.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="408.5" y="453.5" class="dt" text-anchor="middle" transform="rotate(-90 408.5 453.5)">42"</text>
-<line x1="168.75" y1="139.5" x2="168.75" y2="49" class="ext"/>
-<line x1="285.75" y1="139.5" x2="285.75" y2="49" class="ext"/>
+<line x1="168.75" y1="126.75" x2="168.75" y2="49" class="ext"/>
+<line x1="285.75" y1="126.75" x2="285.75" y2="49" class="ext"/>
 <line x1="168.75" y1="54" x2="285.75" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="227.25" y="49" class="dt" text-anchor="middle">19-1/2"</text>
 <line x1="120" y1="78" x2="120" y2="49" class="ext"/>
@@ -632,9 +633,9 @@
 <text x="227.25" y="342.5" class="lbl" text-anchor="middle">CUTOUT</text>
 <circle cx="318.0" cy="355.25" r="6" fill="#666"/>
 <rect x="292.0" y="352.25" width="26" height="6" rx="3" fill="#666"/>
-<text x="227.25" y="673.5" class="code" text-anchor="middle">WD-70HG-ADA (Factory warranty)</text>
-<text x="227.25" y="692.5" class="name" text-anchor="middle">Half Glass ADA  -  19-1/2" x 31" cutout</text>
-<text x="227.25" y="710.5" class="note" text-anchor="middle">Exposed glass 18-3/4" x 30-1/4"  (cutout less 3/4")</text>
+<text x="227.25" y="673.5" class="code" text-anchor="middle">WD-70HG-ADA FW 86 &amp; 161</text>
+<text x="227.25" y="692.5" class="name" text-anchor="middle">Half Glass ADA  -  19-1/2" x 33-1/8" cutout</text>
+<text x="227.25" y="710.5" class="note" text-anchor="middle">Exposed glass 18-3/4" x 32-3/8"  (cutout less 3/4")</text>
 <text x="227.25" y="728.5" class="note" text-anchor="middle">* Particleboard core complies with factory warranty</text>
 <text x="227.25" y="745.5" class="note" text-anchor="middle">* Visible lite 43" above finish floor</text>
 <text x="227.25" y="762.5" class="note" text-anchor="middle" fill="#c0392b" style="fill:#c0392b">* Not a stock Cleary glass size</text>

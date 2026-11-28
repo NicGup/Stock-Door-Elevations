@@ -6,7 +6,7 @@ Elevation drawings for stock wood and hollow metal doors. There's one image per 
 
 | Folder | What's in it |
 |---|---|
-| `wood/` | One PNG + SVG per wood elevation (WD-F, WD-70NL, WD-70V, WD-70HG, WD-70HG-ADA, WD-70HG-ADA-FW1, WD-70HG-ADA-FW2, WD-68HG-ADA, WD-70FG, WD-80FG, WD-L, WD-CO) |
+| `wood/` | One PNG + SVG per wood elevation (WD-F, WD-70NL, WD-70V, WD-70HG, WD-70HG-ADA, WD-70HG-ADA-FW-161-only, WD-70HG-ADA-FW-86-161, WD-68HG-ADA, WD-70FG, WD-80FG, WD-L, WD-CO) |
 | `hollow_metal/` | One PNG + SVG per HM elevation (HM-F, HM-NL, HM-V, HM-HG, HM-FG, HM-FG+, HM-L) |
 | `sheets/` | Combined elevation sheets for each door type (PDF, PNG, SVG) |
 | `make_elevations.py` | Script that draws everything |

@@ -29,16 +29,17 @@ WOOD = [
     ("WD-70HG",  "Half Glass",                84, [dict(kind="lite", w=24, h=30, top=10, stiles=True)]),
     ("WD-70HG-ADA", "Half Glass ADA",          84, [dict(kind="lite", w=23.125, h=31.125, top=10.125, stiles=True)],
         [("* Particleboard core does not comply with factory warranty with 86 prep", "#c0392b"), "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
-    ("WD-70HG-ADA-FW1", "Half Glass ADA  -  19-1/2\" x 33\" cutout", 84,
-        [dict(kind="lite", w=19.5, h=33, top=8.25, stiles=True)],
+    ("WD-70HG-ADA-FW-161-only", "Half Glass ADA  -  22-1/8\" x 34-7/16\" cutout", 84,
+        [dict(kind="lite", w=22.125, h=34.4375, top=6.8125, stiles=True)],
+        [[("* Particleboard core complies with factory warranty", None)],
+         [("with 161 prep, ", None), ("but not 86 prep", "#c0392b")],
+         "* Visible lite 43\" above finish floor", ("* Not a stock Cleary glass size", "#c0392b")],
+        "WD-70HG-ADA FW 161 only"),
+    ("WD-70HG-ADA-FW-86-161", "Half Glass ADA  -  19-1/2\" x 33-1/8\" cutout", 84,
+        [dict(kind="lite", w=19.5, h=33.125, top=8.125, stiles=True)],
         ["* Particleboard core complies with factory warranty",
          "* Visible lite 43\" above finish floor", ("* Not a stock Cleary glass size", "#c0392b")],
-        "WD-70HG-ADA (Factory warranty)"),
-    ("WD-70HG-ADA-FW2", "Half Glass ADA  -  19-1/2\" x 31\" cutout", 84,
-        [dict(kind="lite", w=19.5, h=31, top=10.25, stiles=True)],
-        ["* Particleboard core complies with factory warranty",
-         "* Visible lite 43\" above finish floor", ("* Not a stock Cleary glass size", "#c0392b")],
-        "WD-70HG-ADA (Factory warranty)"),
+        "WD-70HG-ADA FW 86 & 161"),
     ("WD-68HG-ADA", "Half Glass ADA",        80, [dict(kind="lite", w=23.125, h=29.125, top=8.125, stiles=True)],
         [("* Particleboard core does not comply with factory warranty with 86 prep", "#c0392b"),
          "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
@@ -226,12 +227,14 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
 
     p += lever
     by = floor + 85
-    p.append(f'<text x="{x0+dw/2}" y="{by}" class="code" text-anchor="middle">{title or code}</text>')
+    p.append(f'<text x="{x0+dw/2}" y="{by}" class="code" text-anchor="middle">{(title or code).replace("&", "&amp;")}</text>')
     p.append(f'<text x="{x0+dw/2}" y="{by+19}" class="name" text-anchor="middle">{name}</text>')
     if notes and (wood or True):
         p.append(f'<text x="{x0+dw/2}" y="{by+37}" class="note" text-anchor="middle">{notes[0]}</text>')
     lines = []
-    for t in extra:                 # a note is "text" or ("text", "#color")
+    for t in extra:                 # "text" | ("text", "#color") | [("seg", color), ...]
+        if isinstance(t, list):
+            lines.append((t, "segs")); continue
         t, col = (t, None) if isinstance(t, str) else t
         if len(t) > 52:             # wrap long notes onto two lines
             cut = t.rfind(" ", 0, len(t) // 2 + 6)
@@ -239,6 +242,10 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
         else:
             lines.append((t, col))
     for i, (t, col) in enumerate(lines):
+        if col == "segs":
+            spans = "".join((f'<tspan style="fill:{c}">{x}</tspan>' if c else f'<tspan>{x}</tspan>') for x, c in ((x.replace(' ', '&#160;'), c) for x, c in t))
+            p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle" xml:space="preserve">{spans}</text>')
+            continue
         fill = f' fill="{col}" style="fill:{col}"' if col else ""
         p.append(f'<text x="{x0+dw/2}" y="{by+55+i*17}" class="note" text-anchor="middle"{fill}>{t}</text>')
     by += 17 * len(lines)
