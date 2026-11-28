@@ -6,7 +6,7 @@ Elevation drawings for stock wood and hollow metal doors. There's one image per 
 
 | Folder | What's in it |
 |---|---|
-| `wood/` | One PNG + SVG per wood elevation (WD-F, WD-70NL-6X21, WD-70NL-5X26, WD-70NL-7x31-ADA, WD-70V, WD-70HG, WD-70HG-ADA, WD-70HG-ADA-FW-161-only, WD-70HG-ADA-FW-86-161, WD-68HG-ADA, WD-70FG, WD-80FG, WD-L, WD-CO) |
+| `wood/` | One PNG + SVG per wood elevation (WD-F, WD-70NL-6X21, WD-70NL-5X26, WD-70NL-7x31-ADA, WD-70V, WD-70HG, WD-70HG-ADA, WD-70HG-ADA-FW-161-only, WD-70HG-ADA-FW-86-161, WD-68HG-ADA, WD-70FG, WD-70FG-Alt, WD-80FG, WD-L, WD-L-Alt, WD-CO) |
 | `hollow_metal/` | One PNG + SVG per HM elevation (HM-F, HM-NL, HM-V, HM-HG, HM-FG, HM-FG+, HM-L) |
 | `sheets/` | Combined elevation sheets for each door type (PDF, PNG, SVG) |
 | `make_elevations.py` | Script that draws everything |
@@ -35,4 +35,4 @@ python3 make_elevations.py .
 
 It needs Python 3 and `rsvg-convert` (librsvg).
 
-Some lite sizes are still placeholders and must be verified before ordering: WD-70HG, WD-70FG, WD-80FG, WD-L, WD-CO and all HM lites.
+Some sizes are still placeholders and must be verified before ordering: WD-80FG, WD-CO and all HM lites and louvers.

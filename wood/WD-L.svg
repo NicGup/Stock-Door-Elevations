@@ -52,39 +52,54 @@
 <line x1="98" y1="55" x2="98" y2="71" class="dim" marker-end="url(#a)"/>
 <line x1="98" y1="96" x2="98" y2="80" class="dim" marker-end="url(#a)"/>
 <text x="90" y="65" class="dt" text-anchor="end">1/8" TOP</text>
-<rect x="155.25" y="423.5" width="144.0" height="108.0" class="louv"/>
-<line x1="159.25" y1="429.5" x2="295.25" y2="429.5" class="slat"/>
-<line x1="159.25" y1="436.5" x2="295.25" y2="436.5" class="slat"/>
-<line x1="159.25" y1="443.5" x2="295.25" y2="443.5" class="slat"/>
-<line x1="159.25" y1="450.5" x2="295.25" y2="450.5" class="slat"/>
-<line x1="159.25" y1="457.5" x2="295.25" y2="457.5" class="slat"/>
-<line x1="159.25" y1="464.5" x2="295.25" y2="464.5" class="slat"/>
-<line x1="159.25" y1="471.5" x2="295.25" y2="471.5" class="slat"/>
-<line x1="159.25" y1="478.5" x2="295.25" y2="478.5" class="slat"/>
-<line x1="159.25" y1="485.5" x2="295.25" y2="485.5" class="slat"/>
-<line x1="159.25" y1="492.5" x2="295.25" y2="492.5" class="slat"/>
-<line x1="159.25" y1="499.5" x2="295.25" y2="499.5" class="slat"/>
-<line x1="159.25" y1="506.5" x2="295.25" y2="506.5" class="slat"/>
-<line x1="159.25" y1="513.5" x2="295.25" y2="513.5" class="slat"/>
-<line x1="159.25" y1="520.5" x2="295.25" y2="520.5" class="slat"/>
-<line x1="159.25" y1="527.5" x2="295.25" y2="527.5" class="slat"/>
-<line x1="299.25" y1="531.5" x2="407.5" y2="531.5" class="ext"/>
+<rect x="155.25" y="383.0" width="144.0" height="144.0" class="louv"/>
+<line x1="159.25" y1="389.0" x2="295.25" y2="389.0" class="slat"/>
+<line x1="159.25" y1="396.0" x2="295.25" y2="396.0" class="slat"/>
+<line x1="159.25" y1="403.0" x2="295.25" y2="403.0" class="slat"/>
+<line x1="159.25" y1="410.0" x2="295.25" y2="410.0" class="slat"/>
+<line x1="159.25" y1="417.0" x2="295.25" y2="417.0" class="slat"/>
+<line x1="159.25" y1="424.0" x2="295.25" y2="424.0" class="slat"/>
+<line x1="159.25" y1="431.0" x2="295.25" y2="431.0" class="slat"/>
+<line x1="159.25" y1="438.0" x2="295.25" y2="438.0" class="slat"/>
+<line x1="159.25" y1="445.0" x2="295.25" y2="445.0" class="slat"/>
+<line x1="159.25" y1="452.0" x2="295.25" y2="452.0" class="slat"/>
+<line x1="159.25" y1="459.0" x2="295.25" y2="459.0" class="slat"/>
+<line x1="159.25" y1="466.0" x2="295.25" y2="466.0" class="slat"/>
+<line x1="159.25" y1="473.0" x2="295.25" y2="473.0" class="slat"/>
+<line x1="159.25" y1="480.0" x2="295.25" y2="480.0" class="slat"/>
+<line x1="159.25" y1="487.0" x2="295.25" y2="487.0" class="slat"/>
+<line x1="159.25" y1="494.0" x2="295.25" y2="494.0" class="slat"/>
+<line x1="159.25" y1="501.0" x2="295.25" y2="501.0" class="slat"/>
+<line x1="159.25" y1="508.0" x2="295.25" y2="508.0" class="slat"/>
+<line x1="159.25" y1="515.0" x2="295.25" y2="515.0" class="slat"/>
+<line x1="159.25" y1="522.0" x2="295.25" y2="522.0" class="slat"/>
+<line x1="299.25" y1="527.0" x2="407.5" y2="527.0" class="ext"/>
 <line x1="299.25" y1="579.5" x2="407.5" y2="579.5" class="ext"/>
-<line x1="402.5" y1="531.5" x2="402.5" y2="579.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="408.5" y="555.5" class="dt" text-anchor="middle" transform="rotate(-90 408.5 555.5)">8"</text>
-<line x1="301.25" y1="423.5" x2="367.5" y2="423.5" class="ext"/>
-<line x1="301.25" y1="531.5" x2="367.5" y2="531.5" class="ext"/>
-<line x1="362.5" y1="423.5" x2="362.5" y2="531.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="368.5" y="477.5" class="dt" text-anchor="middle" transform="rotate(-90 368.5 477.5)">18"</text>
-<line x1="155.25" y1="421.5" x2="155.25" y2="49" class="ext"/>
-<line x1="299.25" y1="421.5" x2="299.25" y2="49" class="ext"/>
+<line x1="402.5" y1="527.0" x2="402.5" y2="579.5" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="553.25" class="dt" text-anchor="middle" transform="rotate(-90 408.5 553.25)">8-3/4"</text>
+<line x1="301.25" y1="383.0" x2="367.5" y2="383.0" class="ext"/>
+<line x1="301.25" y1="527.0" x2="367.5" y2="527.0" class="ext"/>
+<line x1="362.5" y1="383.0" x2="362.5" y2="527.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="368.5" y="455.0" class="dt" text-anchor="middle" transform="rotate(-90 368.5 455.0)">24"</text>
+<line x1="155.25" y1="381.0" x2="155.25" y2="49" class="ext"/>
+<line x1="299.25" y1="381.0" x2="299.25" y2="49" class="ext"/>
 <line x1="155.25" y1="54" x2="299.25" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="227.25" y="49" class="dt" text-anchor="middle">24"</text>
-<text x="227.25" y="546.5" class="lbl" text-anchor="middle">LOUVER</text>
+<line x1="120" y1="78" x2="120" y2="49" class="ext"/>
+<line x1="155.25" y1="78" x2="155.25" y2="49" class="ext"/>
+<line x1="120" y1="54" x2="155.25" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="137.625" y="49" class="dt" text-anchor="middle">5-7/8"</text>
+<line x1="299.25" y1="78" x2="299.25" y2="49" class="ext"/>
+<line x1="334.5" y1="78" x2="334.5" y2="49" class="ext"/>
+<line x1="299.25" y1="54" x2="334.5" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="316.875" y="49" class="dt" text-anchor="middle">5-7/8"</text>
+<text x="137.625" y="36" class="lbl" text-anchor="middle">HINGE STILE</text>
+<text x="316.875" y="36" class="lbl" text-anchor="middle">LOCK STILE</text>
+<text x="227.25" y="542.0" class="lbl" text-anchor="middle">LOUVER</text>
 <circle cx="318.0" cy="355.25" r="6" fill="#666"/>
 <rect x="292.0" y="352.25" width="26" height="6" rx="3" fill="#666"/>
 <text x="227.25" y="673.5" class="code" text-anchor="middle">WD-L</text>
 <text x="227.25" y="692.5" class="name" text-anchor="middle">Bottom Louver</text>
-<text x="227.25" y="710.5" class="note" text-anchor="middle">Louver 24" x 18"</text>
+<text x="227.25" y="710.5" class="note" text-anchor="middle">Louver cutout 24" x 24"</text>
 <text x="227.25" y="728.5" class="sub" text-anchor="middle">Wood  •  Nominal 3/0 x 7/0  •  Net 35-3/4" x 83-1/4"  •  5/8" undercut</text>
 </svg>

@@ -54,9 +54,15 @@ WOOD = [
     ("WD-68HG-ADA", "Half Glass ADA",        80, [dict(kind="lite", w=23.125, h=29.125, top=8.125, stiles=True)],
         [("* Particleboard core does not comply with factory warranty with 86 prep", "#c0392b"),
          "* Visible lite 43\" above finish floor", "* Stock Cleary glass size"]),
-    ("WD-70FG",  "FG / SCLC (Full Glass)",    84, [dict(kind="lite", w=24, h=66, top=7, stiles=True)]),
+    ("WD-70FG",  "FG / SCLC (Full Glass)",    84, [dict(kind="lite", w=24, h=66, top=7, stiles=True)],
+        ["* Structural composite lumber core complies with factory warranty for 86 & 161 preps",
+         "* Stock Cleary glass size"]),
+    ("WD-70FG-Alt",  "FG / SCLC (Full Glass)",    84, [dict(kind="lite", w=23.125, h=63.125, top=7, stiles=True)],
+        ["* Structural composite lumber core complies with factory warranty for 86 & 161 preps",
+         "* Stock Cleary glass size"]),
     ("WD-80FG", "FG / SCLC + (Full Glass)",  96, [dict(kind="lite", w=24, h=78, top=7, stiles=True)]),
-    ("WD-L",   "Bottom Louver",             84, [dict(kind="louver", w=24, h=18, bottom=8)]),
+    ("WD-L",   "Bottom Louver",             84, [dict(kind="louver", w=24, h=24, bottom=8.75, stiles=True)]),
+    ("WD-L-Alt", "Bottom Louver",           84, [dict(kind="louver", w=24, h=18, bottom=14.75, stiles=True)]),
     ("WD-CO",  "Cutout Only (no kit)",      84, [dict(kind="cutout", w=10, h=10, top=10, lock=6.5)]),
 ]
 HM = [
@@ -212,7 +218,7 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
             while yy < oy + rh - 3:
                 p.append(f'<line x1="{ox+4}" y1="{yy}" x2="{ox+rw-4}" y2="{yy}" class="slat"/>')
                 yy += 7
-            notes.append(f'Louver {frac(ow)} x {frac(oh)}')
+            notes.append(f'Louver cutout {frac(ow)} x {frac(oh)}')
             cap = "LOUVER"
             p += dim_v(oy + rh, y0 + dh, rx + 40, frac(h - top - oh), ext_from=ox + rw, side="right")
         else:
