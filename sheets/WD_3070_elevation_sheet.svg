@@ -13,7 +13,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -73,7 +73,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -168,7 +168,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -263,7 +263,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -358,7 +358,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -453,7 +453,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -553,7 +553,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -654,7 +654,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -754,7 +754,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -854,7 +854,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -954,7 +954,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -1059,7 +1059,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
@@ -1159,7 +1159,7 @@
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{fill:#f3e6cf;stroke:#222;stroke-width:2.2}
-.glass{fill:#dcebf7} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
 .cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
 .louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
 .cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}

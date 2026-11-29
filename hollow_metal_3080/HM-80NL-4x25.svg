@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564.5" height="891" viewBox="0 0 564.5 891">
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,2 L10,5 L0,8" fill="none" stroke="#333" stroke-width="1.4"/></marker>
+<pattern id="glass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="14" stroke="#8fb3d1" stroke-width="1"/></pattern>
+<pattern id="flr" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
+<style>
+.door{fill:#e9ecef;stroke:#222;stroke-width:2.2}
+.glass{fill:#dcebf7} .kitframe{fill:#9aa0a6;stroke:#222;stroke-width:.8} .bead{fill:#d4b27e;stroke:#222;stroke-width:.8}
+.cutln{fill:none;stroke:#222;stroke-width:1.6} .kit{fill:none;stroke:#222;stroke-width:1}
+.louv{fill:#fff;stroke:#222;stroke-width:1.6} .slat{stroke:#555;stroke-width:1}
+.cut{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}
+.dim{stroke:#333;stroke-width:1} .ext{stroke:#999;stroke-width:.8}
+.dt{font:11px DejaVu Sans, Arial, sans-serif;fill:#222} .lbl{font:10px DejaVu Sans, Arial, sans-serif;fill:#555}
+.code{font:bold 22px DejaVu Sans, Arial, sans-serif;fill:#111} .name{font:13px DejaVu Sans, Arial, sans-serif;fill:#333}
+.note{font:bold 12px DejaVu Sans, Arial, sans-serif;fill:#1f5f8b} .sub{font:11px DejaVu Sans, Arial, sans-serif;fill:#666}
+</style>
+<rect width="564.5" height="891" fill="#fff"/>
+<rect x="120" y="80" width="214.5" height="570.75" class="door"/>
+<line x1="123" y1="80" x2="123" y2="650.75" stroke="#999" stroke-width=".8"/>
+<line x1="331.5" y1="80" x2="331.5" y2="650.75" stroke="#999" stroke-width=".8"/>
+<rect x="50" y="659.75" width="354.5" height="10" fill="url(#flr)"/>
+<line x1="50" y1="659.75" x2="404.5" y2="659.75" stroke="#222" stroke-width="1.6"/>
+<text x="404.5" y="683.75" class="lbl" text-anchor="end">FINISH FLOOR</text>
+<rect x="50" y="61" width="354.5" height="10" fill="url(#flr)"/>
+<line x1="50" y1="71" x2="404.5" y2="71" stroke="#222" stroke-width="1.6"/>
+<rect x="116" y="110.0" width="5" height="27.0" fill="#666"/>
+<rect x="116" y="254.0" width="5" height="27.0" fill="#666"/>
+<rect x="116" y="398.0" width="5" height="27.0" fill="#666"/>
+<rect x="116" y="590.75" width="5" height="27.0" fill="#666"/>
+<text x="126" y="642.75" class="lbl">HINGE</text>
+<text x="328.5" y="642.75" class="lbl" text-anchor="end">LOCK</text>
+<line x1="120" y1="661.75" x2="120" y2="709.75" class="ext"/>
+<line x1="334.5" y1="661.75" x2="334.5" y2="709.75" class="ext"/>
+<line x1="120" y1="704.75" x2="334.5" y2="704.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="227.25" y="699.75" class="dt" text-anchor="middle">NET 35-3/4"</text>
+<line x1="118" y1="80" x2="65" y2="80" class="ext"/>
+<line x1="118" y1="650.75" x2="65" y2="650.75" class="ext"/>
+<line x1="70" y1="80" x2="70" y2="650.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="64" y="365.375" class="dt" text-anchor="middle" transform="rotate(-90 64 365.375)">NET 95-1/8"  (7'-11-1/8")</text>
+<line x1="118" y1="650.75" x2="93" y2="650.75" class="ext"/>
+<line x1="118" y1="659.75" x2="93" y2="659.75" class="ext"/>
+<line x1="98" y1="634.75" x2="98" y2="650.75" class="dim" marker-end="url(#a)"/>
+<line x1="98" y1="675.75" x2="98" y2="659.75" class="dim" marker-end="url(#a)"/>
+<text x="90" y="644.75" class="dt" text-anchor="end">3/4" U/C</text>
+<line x1="98" y1="55" x2="98" y2="71" class="dim" marker-end="url(#a)"/>
+<line x1="98" y1="96" x2="98" y2="80" class="dim" marker-end="url(#a)"/>
+<text x="90" y="65" class="dt" text-anchor="end">1/8" TOP</text>
+<rect x="262.5" y="215.0" width="36.0" height="162.0" class="kitframe"/>
+<rect x="268.5" y="221.0" width="24.0" height="150.0" class="glass"/>
+<rect x="268.5" y="221.0" width="24.0" height="150.0" fill="url(#glass)" opacity=".7"/>
+<rect x="268.5" y="221.0" width="24.0" height="150.0" fill="none" stroke="#222" stroke-width=".8"/>
+<rect x="262.5" y="215.0" width="36.0" height="162.0" class="cutln"/>
+<line x1="298.5" y1="371.0" x2="447.5" y2="371.0" class="ext"/>
+<line x1="298.5" y1="659.75" x2="447.5" y2="659.75" class="ext"/>
+<line x1="442.5" y1="371.0" x2="442.5" y2="659.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="448.5" y="515.375" class="dt" text-anchor="middle" transform="rotate(-90 448.5 515.375)">47-3/8" AFF to glass</text>
+<line x1="300.5" y1="215.0" x2="367.5" y2="215.0" class="ext"/>
+<line x1="300.5" y1="377.0" x2="367.5" y2="377.0" class="ext"/>
+<line x1="362.5" y1="215.0" x2="362.5" y2="377.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="368.5" y="296.0" class="dt" text-anchor="middle" transform="rotate(-90 368.5 296.0)">27"</text>
+<line x1="336.5" y1="80" x2="407.5" y2="80" class="ext"/>
+<line x1="336.5" y1="215.0" x2="407.5" y2="215.0" class="ext"/>
+<line x1="402.5" y1="80" x2="402.5" y2="215.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="147.5" class="dt" text-anchor="middle" transform="rotate(-90 408.5 147.5)">22-1/2"</text>
+<line x1="336.5" y1="377.0" x2="407.5" y2="377.0" class="ext"/>
+<line x1="336.5" y1="650.75" x2="407.5" y2="650.75" class="ext"/>
+<line x1="402.5" y1="377.0" x2="402.5" y2="650.75" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408.5" y="513.875" class="dt" text-anchor="middle" transform="rotate(-90 408.5 513.875)">45-5/8"</text>
+<line x1="262.5" y1="213.0" x2="262.5" y2="49" class="ext"/>
+<line x1="298.5" y1="213.0" x2="298.5" y2="49" class="ext"/>
+<line x1="262.5" y1="54" x2="298.5" y2="54" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="280.5" y="49" class="dt" text-anchor="middle">6"</text>
+<line x1="298.5" y1="78" x2="298.5" y2="25" class="ext"/>
+<line x1="334.5" y1="78" x2="334.5" y2="25" class="ext"/>
+<line x1="298.5" y1="30" x2="334.5" y2="30" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="316.5" y="25" class="dt" text-anchor="middle">6"</text>
+<text x="280.5" y="392.0" class="lbl" text-anchor="middle">CUTOUT</text>
+<circle cx="318.0" cy="427.25" r="6" fill="#666"/>
+<rect x="292.0" y="424.25" width="26" height="6" rx="3" fill="#666"/>
+<text x="227.25" y="744.75" class="code" text-anchor="middle">HM-80NL-4x25</text>
+<text x="227.25" y="763.75" class="name" text-anchor="middle">Narrow Lite</text>
+<text x="227.25" y="781.75" class="note" text-anchor="middle">Exposed glass 4" x 25"  (cutout less 2")</text>
+<text x="227.25" y="799.75" class="note" text-anchor="middle">* Lite kit: LiteKit.TG.4x25 / LiteKit.FR.4x25</text>
+<text x="227.25" y="816.75" class="note" text-anchor="middle" fill="#c0392b" style="fill:#c0392b">* Not ADA compliant</text>
+<text x="227.25" y="833.75" class="note" text-anchor="middle">* Exposed glass 47-3/8" above finish floor</text>
+<text x="227.25" y="850.75" class="note" text-anchor="middle">* DLF standard lite location</text>
+<text x="227.25" y="867.75" class="sub" text-anchor="middle">Hollow Metal  •  Nominal 3/0 x 8/0  •  Net 35-3/4" x 95-1/8"  •  3/4" undercut</text>
+</svg>

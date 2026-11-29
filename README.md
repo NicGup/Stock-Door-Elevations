@@ -10,7 +10,7 @@ Elevation drawings for stock wood and hollow metal doors. There's one image per 
 | `wood_3068/` | 3/0 x 6/8 wood elevations (WD-68…), Cleary stock cutouts, notes generated from the lite-to-lock check |
 | `wood_3080/` | 3/0 x 8/0 wood elevations (WD-80…), same approach |
 | `conflict_checks/` | Filled Lite/Lock Calculator PDFs (86 + 161) for every 3068/3080 lite, plus a summary table |
-| `hollow_metal/` | One PNG + SVG per HM elevation (HM-F, HM-NL, HM-V, HM-HG, HM-FG, HM-FG+, HM-L) |
+| `hollow_metal_3068/`, `hollow_metal_3070/`, `hollow_metal_3080/` | HM elevations per door size from the stock lite kit list: cutout = kit exposed glass + 2", exposed glass at 43" AFF, 3/4" undercut |
 | `sheets/` | Combined elevation sheets for each door type (PDF, PNG, SVG) |
 | `make_elevations.py` | Script that draws everything |
 | `sets_3068_3080.py`, `conflict.py`, `fill_conflict_tool.py` | 3068/3080 definitions, the calculator's lite-to-lock math, and the calculator filler |
@@ -39,4 +39,4 @@ python3 make_elevations.py .
 
 It needs Python 3 and `rsvg-convert` (librsvg).
 
-Some sizes are still placeholders and must be verified before ordering: WD-80FG and all HM lites and louvers.
+Verify sizes against current supplier data before ordering.

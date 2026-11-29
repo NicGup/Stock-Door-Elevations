@@ -126,7 +126,7 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
 <line x1="0" y1="0" x2="0" y2="10" stroke="#999" stroke-width="1"/></pattern></defs>
 <style>
 .door{{fill:{'#f3e6cf' if wood else '#e9ecef'};stroke:#222;stroke-width:2.2}}
-.glass{{fill:#dcebf7}} .bead{{fill:#d4b27e;stroke:#222;stroke-width:.8}}
+.glass{{fill:#dcebf7}} .kitframe{{fill:#9aa0a6;stroke:#222;stroke-width:.8}} .bead{{fill:#d4b27e;stroke:#222;stroke-width:.8}}
 .cutln{{fill:none;stroke:#222;stroke-width:1.6}} .kit{{fill:none;stroke:#222;stroke-width:1}}
 .louv{{fill:#fff;stroke:#222;stroke-width:1.6}} .slat{{stroke:#555;stroke-width:1}}
 .cut{{fill:#fff;stroke:#c0392b;stroke-width:1.6;stroke-dasharray:6 4}}
@@ -182,16 +182,17 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
         rx = x0 + dw + 28
         kind = o["kind"]
         if kind == "lite":
-            if wood:
-                b = bead * S
-                p.append(f'<rect x="{ox}" y="{oy}" width="{rw}" height="{rh}" class="bead"/>')
+            if wood or "frame" in o:
+                fb = o.get("frame", bead)          # wood bead, or HM lite-kit frame
+                b = fb * S
+                p.append(f'<rect x="{ox}" y="{oy}" width="{rw}" height="{rh}" class="{"bead" if wood else "kitframe"}"/>')
                 p.append(f'<rect x="{ox+b}" y="{oy+b}" width="{rw-2*b}" height="{rh-2*b}" class="glass"/>')
                 p.append(f'<rect x="{ox+b}" y="{oy+b}" width="{rw-2*b}" height="{rh-2*b}" fill="url(#glass)" opacity=".7"/>')
                 p.append(f'<rect x="{ox+b}" y="{oy+b}" width="{rw-2*b}" height="{rh-2*b}" fill="none" stroke="#222" stroke-width=".8"/>')
                 p.append(f'<rect x="{ox}" y="{oy}" width="{rw}" height="{rh}" class="cutln"/>')
-                ew, eh = ow - 2 * bead, oh - 2 * bead
-                vis_bottom = h - top - oh + bead
-                notes.append(f'Exposed glass {frac(ew)} x {frac(eh)}  (cutout less 3/4")')
+                ew, eh = ow - 2 * fb, oh - 2 * fb
+                vis_bottom = h - top - oh + fb
+                notes.append(f'Exposed glass {frac(ew)} x {frac(eh)}  (cutout less {frac(2 * fb)})')
                 cap = "CUTOUT"
             else:
                 p.append(f'<rect x="{ox}" y="{oy}" width="{rw}" height="{rh}" class="glass"/>')
@@ -268,11 +269,14 @@ def door_svg(code, name, nominal_h, openings, mat, extra=(), title=None):
 
 def main(out):
     from sets_3068_3080 import WOOD68, WOOD80
+    from hm_sets import HM68, HM70, HM80
     os.makedirs(out, exist_ok=True)
     SETS = [("WD", WOOD, "wood", "Stock Wood Door Elevations  -  3/0 x 7/0", "WD_3070_elevation_sheet"),
             ("WD", WOOD68, "wood_3068", "Stock Wood Door Elevations  -  3/0 x 6/8", "WD_3068_elevation_sheet"),
             ("WD", WOOD80, "wood_3080", "Stock Wood Door Elevations  -  3/0 x 8/0", "WD_3080_elevation_sheet"),
-            ("HM", HM, "hollow_metal", "Stock Hollow Metal Door Elevations", "HM_elevation_sheet")]
+            ("HM", HM68, "hollow_metal_3068", "Stock Hollow Metal Door Elevations  -  3/0 x 6/8", "HM_3068_elevation_sheet"),
+            ("HM", HM70, "hollow_metal_3070", "Stock Hollow Metal Door Elevations  -  3/0 x 7/0", "HM_3070_elevation_sheet"),
+            ("HM", HM80, "hollow_metal_3080", "Stock Hollow Metal Door Elevations  -  3/0 x 8/0", "HM_3080_elevation_sheet")]
     for mat, rows, folder, title, sheet_name in SETS:
         d = os.path.join(out, folder)
         os.makedirs(d, exist_ok=True)
