@@ -6,9 +6,9 @@ with a 5/8" undercut, labelled 5/8" U/C* with "*Unless noted".
 File / page title: <material> <size> <elevation>[size if repeated] [Non-ADA]
     e.g. "HM 3068 NL4x25 Non-ADA", "WD 3070 HG24x30 Non-ADA", "WD 3080 V"
 
-    python3 make_drawio.py <out_dir> [--preview]
+    python3 make_drawio.py <out_dir> [--preview] [--pdf <pdf_dir>]   (PDFs need rsvg-convert)
 """
-import os, sys, math, re
+import os, sys, math, re, subprocess
 from xml.sax.saxutils import escape
 from make_elevations import WOOD, frac, ft, NET_W, TOP_CLR, MAT
 from sets_3068_3080 import WOOD68, WOOD80
@@ -269,7 +269,7 @@ def door(row, mat):
     return d, W, H
 
 
-def main(out, preview):
+def main(out, preview, pdf_dir=None):
     sets = [("WD", "3068", WOOD68), ("WD", "3070", WOOD), ("WD", "3080", WOOD80),
             ("HM", "3068", HM68), ("HM", "3070", HM70), ("HM", "3080", HM80)]
     os.makedirs(out, exist_ok=True)
@@ -279,9 +279,15 @@ def main(out, preview):
             d, W, H = door(row, mat)
             fn = os.path.join(out, f"{title}.xml")
             open(fn, "w").write(d.drawio(title))
-            if preview:
-                os.makedirs(os.path.join(out, "_preview"), exist_ok=True)
-                open(os.path.join(out, "_preview", title + ".svg"), "w").write(d.svg(W, H))
+            if preview or pdf_dir:
+                sp = os.path.join("/tmp", title + ".svg")
+                open(sp, "w").write(d.svg(W, H))
+                if preview:
+                    os.makedirs(os.path.join(out, "_preview"), exist_ok=True)
+                    open(os.path.join(out, "_preview", title + ".svg"), "w").write(d.svg(W, H))
+                if pdf_dir:
+                    os.makedirs(pdf_dir, exist_ok=True)
+                    subprocess.run(["rsvg-convert", "-f", "pdf", "-o", os.path.join(pdf_dir, title + ".pdf"), sp], check=True)
             made.append((title, row[0]))
     for t, c in made:
         print(f"{t:32s} <- {c}")
@@ -289,4 +295,5 @@ def main(out, preview):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], "--preview" in sys.argv)
+    pdf = sys.argv[sys.argv.index("--pdf") + 1] if "--pdf" in sys.argv else None
+    main(sys.argv[1], "--preview" in sys.argv, pdf)
