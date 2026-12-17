@@ -15,7 +15,8 @@ Elevation drawings for stock wood and hollow metal doors. There's one image per 
 | `sheets/` | Combined elevation sheets for each door type (PDF, PNG, SVG) |
 | `make_elevations.py` | Script that draws everything |
 | `pdf/` | The same elevations as PDFs, same file names |
-| `make_drawio.py` | Exports the draw.io files and PDFs: `python3 make_drawio.py drawio --pdf pdf` |
+| `png/` | The same elevations as PNG images (2.5x scale), same file names |
+| `make_drawio.py` | Exports the draw.io files and PDFs: `python3 make_drawio.py drawio --pdf pdf --png png` |
 | `sets_3068_3080.py`, `conflict.py`, `fill_conflict_tool.py` | 3068/3080 definitions, the calculator's lite-to-lock math, and the calculator filler |
 
 `+` in a code is spelled `plus` in file names, e.g. `HM-FGplus.png`.
